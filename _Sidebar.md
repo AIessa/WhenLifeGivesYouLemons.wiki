@@ -1,6 +1,5 @@
-### Background Information
-
-### Design
+### Project Documentation
+[List of Custom Yarn Commands]()
 
 ### Tutorials and Resources
 [Links to Tutorials (dev)](https://github.com/AIessa/WhenLifeGivesYouLemons/wiki/Links-to-Tutorials-(dev))
