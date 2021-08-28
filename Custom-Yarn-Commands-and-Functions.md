@@ -1,4 +1,4 @@
-The [DialogUI script](https://github.com/AIessa/WhenLifeGivesYouLemons/blob/main/Scripts/DialogUI.cs) contains a number of Yarn (Yarn Spinner) [Commands](https://github.com/AIessa/WhenLifeGivesYouLemons/wiki/_new#yarn-commands) and [Functions](https://github.com/AIessa/WhenLifeGivesYouLemons/wiki/Custom-Yarn-Functions) that you can use from within a Yarn script to affect other objects in the Unity scene or save and retrieve variable information.
+The [DialogUI script](https://github.com/AIessa/WhenLifeGivesYouLemons/blob/main/Scripts/DialogUI.cs) contains a number of Yarn (Yarn Spinner) [Commands](https://github.com/AIessa/WhenLifeGivesYouLemons/wiki/Custom-Yarn-Commands) and [Functions](https://github.com/AIessa/WhenLifeGivesYouLemons/wiki/Custom-Yarn-Functions) that you can use from within a Yarn script to affect other objects in the Unity scene or save and retrieve variable information.
 
 # Yarn Commands
 Yarn Commands are defined in the following way:
